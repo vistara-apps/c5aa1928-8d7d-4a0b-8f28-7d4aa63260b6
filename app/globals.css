@@ -4,14 +4,14 @@
 
 @layer base {
   :root {
-    /* Default theme variables */
-    --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
+    /* WordWagers Design System */
+    --background: 220 15% 95%;
+    --foreground: 240 85% 10%;
     --card: 0 0% 100%;
-    --card-foreground: 222.2 84% 4.9%;
+    --card-foreground: 240 85% 10%;
     --popover: 0 0% 100%;
-    --popover-foreground: 222.2 84% 4.9%;
-    --primary: 222.2 47.4% 11.2%;
+    --popover-foreground: 240 85% 10%;
+    --primary: 240 85% 50%;
     --primary-50: 210 40% 98%;
     --primary-100: 210 40% 96%;
     --primary-200: 214.3 31.8% 91.4%;
@@ -35,7 +35,7 @@
     --secondary-800: 222.2 47.4% 11.2%;
     --secondary-900: 229.3 84% 4.9%;
     --secondary-950: 229.3 84% 4.9%;
-    --accent: 210 40% 96%;
+    --accent: 200 85% 50%;
     --accent-50: 210 40% 98%;
     --accent-100: 210 40% 96%;
     --accent-200: 214.3 31.8% 91.4%;
@@ -117,6 +117,10 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+    --radius: 0.5rem;
+    --radius-lg: 1rem;
+    --radius-md: 0.75rem;
+    --radius-sm: 0.5rem;
   }
 
   /* CELO Theme Variables */
