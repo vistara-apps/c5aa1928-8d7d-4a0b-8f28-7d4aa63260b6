@@ -3,8 +3,19 @@ import './globals.css'
 import { ThemeProvider } from './components/ThemeProvider'
 
 export const metadata: Metadata = {
-  title: 'Base Mini App',
-  description: 'Built with Zara',
+  title: 'WordWagers',
+  description: 'Bet on the words that move the world.',
+  openGraph: {
+    title: 'WordWagers',
+    description: 'Bet on the words that move the world.',
+    images: ['/og-image.png'],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'WordWagers',
+    description: 'Bet on the words that move the world.',
+    images: ['/og-image.png'],
+  },
 }
 
 export default function RootLayout({
